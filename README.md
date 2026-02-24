@@ -1,4 +1,4 @@
-# 🔮 Customer Churn Prediction — ML Project
+# 🔮 AttritionSense- User Churn Prediction — ML Project
 ### *Because losing a customer silently is the most expensive mistake a business can make.*
 
 ---
@@ -7,7 +7,7 @@
 
 Every day, telecom companies lose customers without knowing *why* — or worse, *who's next*.
 
-This project was my attempt to solve that. I wanted to go beyond just writing code — I wanted to build something that a real business could actually use to take action. So I built an end-to-end ML pipeline that doesn't just predict churn, it tells you **who will leave, how confident we are, and what to do about it.**
+This project was my attempt to solve that. I wanted to go beyond just writing code and I wanted to build something that a real business could actually use to take action. So I built an end-to-end ML pipeline that doesn't just predict churn, it tells you **who will leave, how confident we are, and what to do about it.**
 
 This is one of the first projects in my Data Science journey that made me feel like the skills I'm learning are genuinely useful in the real world.
 
